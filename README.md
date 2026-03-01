@@ -11,10 +11,10 @@ A simple and modern Todo application built with React, Vite, and Supabase.
 ## Visual Demo
 
 ### Supabase Database
-![Supabase Table Editor](/home/vaibhav/.gemini/antigravity/brain/bbe24602-df4b-416e-b8cf-c2f760ea0e31/uploaded_media_0_1772384168178.png)
+![Supabase Table Editor](db.png)
 
 ### Application UI
-![Application Screenshot](/home/vaibhav/.gemini/antigravity/brain/bbe24602-df4b-416e-b8cf-c2f760ea0e31/uploaded_media_1_1772384168178.png)
+![Application Screenshot](app.png)
 
 ## Setup Instructions
 
